@@ -6,6 +6,9 @@ import Footer from "./components/layout/Footer";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
+import Results from "./pages/Results";
+import Courses from "./pages/Courses";
+import Contact from "./pages/Contact";
 
 function PlaceholderPage({ title }: { title: string }) {
   return (
@@ -41,6 +44,9 @@ export default function App() {
         <div className="flex-grow">
 
           <Routes>
+            <Route path="/results" element={<Results />} />
+            <Route path="/courses" element={<Courses />} />
+            <Route path="/contact" element={<Contact />} />
 
             <Route path="/" element={<Home />} />
 
